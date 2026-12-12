@@ -4,7 +4,7 @@ Ready pull requests use [AI Review Workflow](https://github.com/Soulike/ai-revie
 through [the repository caller](../../.github/workflows/review-pr.yml). The caller
 follows the shared workflow's `main`; upstream changes take effect without a
 version-update PR. AI review adds a comment review and the
-`Review / Engine / AI review gate` check. High or medium findings block the gate.
+`Review / AI review gate` check. High or medium findings block the gate.
 A passing gate does not supply a human approval or authorize a merge.
 
 ## Maintain the integration
